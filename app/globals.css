@@ -88,12 +88,80 @@
   * {
     @apply border-border outline-ring/50;
   }
+  html {
+    scroll-behavior: smooth;
+  }
   body {
     @apply bg-background text-foreground;
   }
   ::selection {
     background: var(--rose-soft);
     color: var(--chocolate);
+  }
+}
+
+::view-transition-old(.route-crossfade) {
+  animation: 160ms ease-in both route-fade-out;
+}
+
+::view-transition-new(.route-crossfade) {
+  animation: 240ms ease-out 60ms both route-fade-in;
+}
+
+::view-transition-old(.catalog-crossfade) {
+  animation: 120ms ease-out both catalog-fade-out;
+}
+
+::view-transition-new(.catalog-crossfade) {
+  animation: 180ms ease-out both catalog-fade-in;
+}
+
+@keyframes route-fade-out {
+  to {
+    filter: blur(2px);
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes route-fade-in {
+  from {
+    filter: blur(2px);
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    filter: blur(0);
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes catalog-fade-out {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes catalog-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  ::view-transition-old(*),
+  ::view-transition-new(*),
+  ::view-transition-group(*) {
+    animation-duration: 0s !important;
+    animation-delay: 0s !important;
   }
 }
 

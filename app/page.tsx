@@ -1,11 +1,9 @@
 import { StoreProvider } from "@/components/store-provider"
 import { SiteHeader } from "@/components/site-header"
 import { Hero } from "@/components/hero"
-import { CategoryGrid } from "@/components/category-grid"
-import { ProductSection } from "@/components/product-section"
+import { CatalogBrowser } from "@/components/catalog-browser"
 import { FloatingCta } from "@/components/floating-cta"
 import { SiteFooter } from "@/components/site-footer"
-import { PRODUCT_SECTIONS } from "@/lib/products"
 
 export default function HomePage() {
   return (
@@ -13,16 +11,7 @@ export default function HomePage() {
       <SiteHeader />
       <main>
         <Hero />
-        <CategoryGrid />
-        {PRODUCT_SECTIONS.map((section) => (
-          <ProductSection
-            key={section.id}
-            id={section.id}
-            eyebrow={section.eyebrow}
-            title={section.title}
-            products={[...section.products]}
-          />
-        ))}
+        <CatalogBrowser />
       </main>
       <SiteFooter />
       <FloatingCta />

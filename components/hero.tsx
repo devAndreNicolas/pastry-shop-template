@@ -31,11 +31,11 @@ export function Hero() {
               Fazer meu pedido
             </Link>
             <a
-              href="#mais-vendidos"
+              href="#cardapio"
               className="inline-flex items-center justify-center gap-2 rounded-full border border-primary px-7 py-3.5 text-sm font-semibold text-primary transition-colors hover:bg-primary hover:text-primary-foreground"
             >
               <ArrowDown className="size-4" aria-hidden="true" />
-              Ver cardápio
+              Explorar cardápio
             </a>
           </div>
         </div>
@@ -61,7 +61,7 @@ export function Hero() {
           <div className="absolute bottom-2 left-8 aspect-square w-[42%] overflow-hidden rounded-full border-[6px] border-card shadow-lg animate-float-slow md:left-12">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/images/cafe.png"
+              src="/images/cookie.png"
               alt="Xícara de café com arte no leite"
               className="h-full w-full object-cover"
             />

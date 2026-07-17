@@ -20,14 +20,14 @@ function item(id: string, name: string, price: string, image: string, descriptio
 }
 
 export const CATEGORIES = [
-  { id: "destaques", label: "Destaques", icon: "Sparkles", href: "#destaques" },
-  { id: "kits", label: "Kits Festa", icon: "PartyPopper", href: "#kits" },
-  { id: "fatias", label: "Fatias", icon: "CakeSlice", href: "#fatias" },
-  { id: "sobremesas", label: "Doces", icon: "IceCreamBowl", href: "#sobremesas" },
-  { id: "bolos", label: "Bolos", icon: "Cake", href: "#bolos" },
-  { id: "salgados", label: "Salgados", icon: "Croissant", href: "#salgados" },
-  { id: "burgers", label: "Burgers", icon: "Beef", href: "#burgers" },
-  { id: "bebidas", label: "Bebidas", icon: "CupSoda", href: "#bebidas" },
+  { id: "destaques", label: "Destaques", icon: "Sparkles", sectionIds: ["destaques"] },
+  { id: "kits", label: "Kits Festa", icon: "PartyPopper", sectionIds: ["kits", "artigos-festa"] },
+  { id: "fatias", label: "Fatias", icon: "CakeSlice", sectionIds: ["fatias"] },
+  { id: "sobremesas", label: "Doces", icon: "IceCreamBowl", sectionIds: ["vovo", "sobremesas"] },
+  { id: "bolos", label: "Bolos", icon: "Cake", sectionIds: ["bolos-pequenos", "bolos"] },
+  { id: "salgados", label: "Salgados", icon: "Croissant", sectionIds: ["salgados", "lanches"] },
+  { id: "burgers", label: "Burgers", icon: "Beef", sectionIds: ["combos", "smash", "combos-uma-pessoa", "burgers", "acompanhamentos"] },
+  { id: "bebidas", label: "Bebidas", icon: "CupSoda", sectionIds: ["bebidas"] },
 ] as const
 
 export const BESTSELLERS: Product[] = [
