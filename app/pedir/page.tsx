@@ -1,12 +1,12 @@
 import type { Metadata } from "next"
 import Link from "next/link"
-import { MessageCircle, Bike, ShoppingBag, ArrowLeft, Check } from "lucide-react"
+import { MessageCircle, ShoppingBag, ArrowLeft, Check } from "lucide-react"
 import { SITE } from "@/lib/site"
 
 export const metadata: Metadata = {
   title: "Como você deseja pedir? — Divinas Guloseimas",
   description:
-    "Escolha o canal mais conveniente para fazer o seu pedido: WhatsApp, iFood ou loja online.",
+    "Escolha o canal mais conveniente para fazer o seu pedido: WhatsApp ou loja online.",
 }
 
 const OPTIONS = [
@@ -19,17 +19,9 @@ const OPTIONS = [
     highlights: ["Bolos sob orçamento", "Kits festa", "Atendimento humano"],
   },
   {
-    label: "iFood",
-    desc: "Entrega rápida para matar a vontade na hora, incluindo o DG Burger.",
-    href: SITE.ifood,
-    icon: Bike,
-    accent: "bg-ifood text-white",
-    highlights: ["Entrega rápida", "DG Burger", "Pagamento no app"],
-  },
-  {
     label: "Loja Online",
     desc: "Compre diretamente pelo catálogo, no seu ritmo.",
-    href: SITE.instagram,
+    href: SITE.store,
     icon: ShoppingBag,
     accent: "bg-primary text-primary-foreground",
     highlights: ["Fatias e doces", "Sobremesas", "Compra rápida"],
@@ -61,14 +53,14 @@ export default function PedirPage() {
           </p>
         </div>
 
-        <div className="mt-10 grid grid-cols-1 gap-5 md:grid-cols-3">
+        <div className="mx-auto mt-10 grid max-w-3xl grid-cols-1 gap-5 md:grid-cols-2">
           {OPTIONS.map(({ label, desc, href, icon: Icon, accent, highlights }) => (
             <a
               key={label}
               href={href}
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex flex-col rounded-3xl border border-border bg-card p-6 shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg"
+              className="group flex h-full flex-col rounded-3xl border border-border bg-card p-6 shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg"
             >
               <span
                 className={`inline-flex size-14 items-center justify-center rounded-2xl ${accent}`}
@@ -87,8 +79,10 @@ export default function PedirPage() {
                   </li>
                 ))}
               </ul>
-              <span className="mt-6 inline-flex items-center justify-center rounded-full border border-primary px-4 py-2.5 text-sm font-semibold text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
-                Escolher {label}
+              <span className="mt-auto pt-6">
+                <span className="inline-flex w-full items-center justify-center rounded-full border border-primary px-4 py-2.5 text-sm font-semibold text-primary transition-colors group-hover:bg-primary group-hover:text-primary-foreground">
+                  Escolher {label}
+                </span>
               </span>
             </a>
           ))}
