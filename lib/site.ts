@@ -13,7 +13,7 @@ export const SITE = {
   whatsapp: whatsappLink("Olá! Gostaria de fazer um pedido na Divinas Guloseimas."),
   store: "https://pedido.anota.ai/loja/divinas-guloseimas?f=msa",
   maps: "https://maps.google.com/?q=Divinas+Guloseimas",
-  address: "Rua das Delícias, 123 — Centro",
+  address: "Rua São Luiz, 86, Maceió, Alagoas, 57062-017",
   hours: "Seg a Sáb, 9h às 20h",
 } as const
 

@@ -21,6 +21,10 @@ export const metadata: Metadata = {
   description:
     'Bolos, fatias gourmet, kits festa, salgados e DG Burger. Peça pelo WhatsApp ou pela loja online. Divinas Guloseimas.',
   generator: 'v0.app',
+  icons: {
+    icon: [{ url: '/divinas-icon.svg', type: 'image/svg+xml' }],
+    shortcut: '/divinas-icon.svg',
+  },
 }
 
 export const viewport: Viewport = {
