@@ -50,10 +50,10 @@ export function ProductModal({
     >
       <Dialog.Portal>
         <Dialog.Backdrop className="fixed inset-0 z-50 bg-chocolate/40 backdrop-blur-sm transition-opacity data-[ending-style]:opacity-0 data-[starting-style]:opacity-0" />
-        <Dialog.Popup className="fixed left-1/2 top-1/2 z-50 w-[calc(100vw-2rem)] max-w-3xl -translate-x-1/2 -translate-y-1/2 overflow-hidden rounded-3xl bg-card shadow-2xl transition-all data-[ending-style]:scale-95 data-[ending-style]:opacity-0 data-[starting-style]:scale-95 data-[starting-style]:opacity-0">
+        <Dialog.Popup className="fixed left-1/2 top-1/2 z-50 w-[calc(100vw-2rem)] max-w-2xl -translate-x-1/2 -translate-y-1/2 overflow-hidden rounded-3xl bg-card shadow-2xl transition-all data-[ending-style]:scale-95 data-[ending-style]:opacity-0 data-[starting-style]:scale-95 data-[starting-style]:opacity-0">
           {product ? (
-            <div className="grid max-h-[85vh] grid-cols-1 overflow-y-auto md:grid-cols-2">
-              <div className="relative min-h-56 bg-secondary">
+            <div className="grid max-h-[85vh] grid-cols-1 overflow-y-auto md:grid-cols-[200px_minmax(0,1fr)]">
+              <div className="relative flex min-h-[200px] items-center justify-center bg-secondary md:min-h-full">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={getProductImageSrc(product)}
@@ -62,7 +62,7 @@ export function ProductModal({
                     event.currentTarget.onerror = null
                     event.currentTarget.src = "/placeholder.svg"
                   }}
-                  className="h-full w-full object-cover"
+                  className="size-[200px] shrink-0 object-cover"
                 />
                 {product.badge ? (
                   <span className="absolute left-4 top-4 rounded-full bg-primary px-3 py-1 text-xs font-semibold text-primary-foreground shadow">

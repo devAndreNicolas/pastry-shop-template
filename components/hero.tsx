@@ -19,7 +19,7 @@ export function Hero() {
 
           <p className="mx-auto mt-5 max-w-md text-pretty leading-relaxed text-muted-foreground lg:mx-0">
             Bolos artesanais, fatias gourmet, kits festa, salgados e uma cafeteria
-            acolhedora. Peça pelo canal que preferir — WhatsApp, iFood ou loja online.
+            acolhedora. Peça pelo canal que preferir — WhatsApp ou loja online.
           </p>
 
           <div className="mt-8 flex flex-col items-stretch justify-center gap-3 sm:flex-row lg:justify-start">

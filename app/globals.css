@@ -29,7 +29,6 @@
   --color-chocolate: var(--chocolate);
   --color-gold: var(--gold);
   --color-whatsapp: var(--whatsapp);
-  --color-ifood: var(--ifood);
 
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   --font-serif: var(--font-playfair), ui-serif, Georgia, serif;
@@ -83,7 +82,6 @@
   --chocolate: #4a2e2a;
   --gold: #d6b36a;
   --whatsapp: #25a55f;
-  --ifood: #ea1d2c;
 }
 
 @layer base {

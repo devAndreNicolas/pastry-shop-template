@@ -10,8 +10,8 @@ const NAV = [
   { label: "Fatias", href: "#fatias" },
   { label: "Doces", href: "#sobremesas" },
   { label: "Kits Festa", href: "#kits" },
-  { label: "Cafeteria", href: "#cafeteria" },
-  { label: "DG Burger", href: "#dg-burger" },
+  { label: "Salgados", href: "#salgados" },
+  { label: "DG Burger", href: "#burgers" },
 ]
 
 export function SiteHeader() {

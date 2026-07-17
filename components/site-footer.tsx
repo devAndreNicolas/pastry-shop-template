@@ -1,11 +1,10 @@
-import { MapPin, MessageCircle, Bike, Camera } from "lucide-react"
+import { MapPin, MessageCircle, ShoppingBag } from "lucide-react"
 import { SITE } from "@/lib/site"
 
 const CONTACT_LINKS = [
   { label: "Como chegar", href: SITE.maps, icon: MapPin },
   { label: "WhatsApp", href: SITE.whatsapp, icon: MessageCircle },
-  { label: "iFood", href: SITE.ifood, icon: Bike },
-  { label: "Instagram", href: SITE.instagram, icon: Camera },
+  { label: "Loja Online", href: SITE.store, icon: ShoppingBag },
 ]
 
 export function SiteFooter() {
@@ -20,7 +19,7 @@ export function SiteFooter() {
           </p>
         </div>
 
-        <div className="mx-auto mt-8 grid max-w-2xl grid-cols-2 gap-3 sm:grid-cols-4">
+        <div className="mx-auto mt-8 grid max-w-xl grid-cols-1 gap-3 sm:grid-cols-3">
           {CONTACT_LINKS.map(({ label, href, icon: Icon }) => (
             <a
               key={label}

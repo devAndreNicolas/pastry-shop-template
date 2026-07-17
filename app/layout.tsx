@@ -18,7 +18,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: 'Divinas Guloseimas — Toda comemoração começa aqui',
   description:
-    'Bolos, fatias gourmet, kits festa, salgados, cafeteria e o DG Burger. Peça pelo WhatsApp, iFood ou pela loja online. Divinas Guloseimas.',
+    'Bolos, fatias gourmet, kits festa, salgados e DG Burger. Peça pelo WhatsApp ou pela loja online. Divinas Guloseimas.',
   generator: 'v0.app',
 }
 

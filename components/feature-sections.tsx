@@ -129,10 +129,10 @@ export function DgBurgerSection() {
             </h2>
             <p className="max-w-sm text-pretty leading-relaxed text-background/80">
               Hambúrgueres artesanais, suculentos e no capricho. Peça agora com entrega
-              rápida pelo iFood.
+              rápida pela nossa loja online.
             </p>
             <div className="mt-2 flex flex-wrap gap-3">
-              <ChannelButton channel="ifood" />
+              <ChannelButton channel="online" />
             </div>
           </div>
           <div className="relative min-h-56 md:min-h-full">
@@ -152,7 +152,7 @@ export function DgBurgerSection() {
 /* Faixa de promessa/confiança */
 const PROMISES = [
   { icon: Cake, title: "Feito à mão", desc: "Receitas artesanais todos os dias" },
-  { icon: Bike, title: "Entrega rápida", desc: "Pelo iFood e delivery próprio" },
+  { icon: Bike, title: "Entrega rápida", desc: "Pela loja online e delivery próprio" },
   { icon: Cookie, title: "Do jeitinho seu", desc: "Encomendas personalizadas" },
   { icon: MapPin, title: "Cafeteria", desc: "Um espaço para viver momentos" },
 ]

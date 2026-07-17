@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react"
 import Link from "next/link"
-import { MessageCircle, MapPin, Bike, PartyPopper, ShoppingBag } from "lucide-react"
+import { MessageCircle, MapPin, PartyPopper, ShoppingBag } from "lucide-react"
 import { channelHref } from "@/components/channel-buttons"
 import { cn } from "@/lib/utils"
 
@@ -51,11 +51,11 @@ const SECTION_CTA: Record<string, CtaConfig> = {
     className: "bg-accent text-accent-foreground",
     external: true,
   },
-  "dg-burger": {
-    label: "Pedir no iFood",
-    href: channelHref("ifood"),
-    icon: Bike,
-    className: "bg-ifood text-white",
+  burgers: {
+    label: "Pedir na loja",
+    href: channelHref("online"),
+    icon: ShoppingBag,
+    className: "bg-primary text-primary-foreground",
     external: true,
   },
 }
