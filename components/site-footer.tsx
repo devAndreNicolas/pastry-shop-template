@@ -1,3 +1,4 @@
+import Link from "next/link"
 import { MapPin, MessageCircle, ShoppingBag } from "lucide-react"
 import { SITE } from "@/lib/site"
 
@@ -17,6 +18,12 @@ export function SiteFooter() {
             Toda comemoração começa aqui. Feito à mão, com carinho, para adoçar os seus
             melhores momentos.
           </p>
+          <Link
+            href="/sobre"
+            className="mt-1 text-sm font-semibold text-rose-soft underline-offset-4 transition-colors hover:text-background hover:underline"
+          >
+            Conheça a nossa história
+          </Link>
         </div>
 
         <div className="mx-auto mt-8 grid max-w-xl grid-cols-1 gap-3 sm:grid-cols-3">

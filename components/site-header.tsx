@@ -34,14 +34,22 @@ export function SiteHeader() {
           </span>
         </Link>
 
-        <Link
-          href="/pedir"
-          className="inline-flex items-center gap-2 rounded-full bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground shadow-sm transition-all hover:brightness-105 active:translate-y-px sm:px-5"
-        >
-          <ShoppingBag className="size-4" aria-hidden="true" />
-          <span className="sm:hidden">Pedir</span>
-          <span className="hidden sm:inline">Peça Agora</span>
-        </Link>
+        <div className="flex items-center gap-2 sm:gap-5">
+          <Link
+            href="/sobre"
+            className="text-sm font-medium text-muted-foreground transition-colors hover:text-primary"
+          >
+            Sobre nós
+          </Link>
+          <Link
+            href="/pedir"
+            className="inline-flex items-center gap-2 rounded-full bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground shadow-sm transition-all hover:brightness-105 active:translate-y-px sm:px-5"
+          >
+            <ShoppingBag className="size-4" aria-hidden="true" />
+            <span className="sm:hidden">Pedir</span>
+            <span className="hidden sm:inline">Peça Agora</span>
+          </Link>
+        </div>
       </div>
     </header>
   )
