@@ -1,5 +1,5 @@
-import { MessageCircle, ShoppingBag, MapPin } from "lucide-react"
-import { SITE, CHANNELS, whatsappLink, type Channel } from "@/lib/site"
+import { MapPin, MessageCircle, ShoppingBag } from "lucide-react"
+import { CHANNELS, channelHref, type Channel } from "@/lib/site"
 import { cn } from "@/lib/utils"
 
 const ICONS: Record<Channel, typeof MessageCircle> = {
@@ -9,27 +9,12 @@ const ICONS: Record<Channel, typeof MessageCircle> = {
 }
 
 const STYLES: Record<Channel, string> = {
-  whatsapp: "bg-whatsapp text-white hover:brightness-95",
-  online: "bg-primary text-primary-foreground hover:brightness-105",
-  maps: "bg-accent text-accent-foreground hover:brightness-95",
+  whatsapp: "bg-primary text-primary-foreground",
+  online: "bg-primary text-primary-foreground",
+  maps: "bg-accent text-accent-foreground",
 }
 
-export function channelHref(channel: Channel, productName?: string) {
-  switch (channel) {
-    case "whatsapp":
-      return whatsappLink(
-        productName
-          ? `Olá! Tenho interesse em: ${productName}. Poderia me passar mais informações?`
-          : "Olá! Gostaria de fazer um pedido na Divinas Guloseimas.",
-      )
-    case "online":
-      return SITE.store
-    case "maps":
-      return SITE.maps
-    default:
-      return "#"
-  }
-}
+export { channelHref }
 
 export function ChannelButton({
   channel,
@@ -43,21 +28,29 @@ export function ChannelButton({
   full?: boolean
 }) {
   const Icon = ICONS[channel]
-  const { cta } = CHANNELS[channel]
+  const href = channelHref(channel, productName)
+  const copy = CHANNELS[channel]
+
+  const classes = cn(
+    "inline-flex items-center justify-center gap-2 rounded-full px-5 py-3 text-sm font-semibold shadow-sm transition-all",
+    href ? STYLES[channel] + " hover:brightness-95 active:translate-y-px" : "cursor-not-allowed bg-muted text-muted-foreground",
+    full && "w-full",
+    className,
+  )
+
+  if (!href) {
+    return (
+      <span className={classes} aria-disabled="true" title="Configure este canal em lib/site.ts">
+        <Icon className="size-[18px]" aria-hidden="true" />
+        {copy.unavailable}
+      </span>
+    )
+  }
+
   return (
-    <a
-      href={channelHref(channel, productName)}
-      target="_blank"
-      rel="noopener noreferrer"
-      className={cn(
-        "inline-flex items-center justify-center gap-2 rounded-full px-5 py-3 text-sm font-semibold shadow-sm transition-all active:translate-y-px",
-        STYLES[channel],
-        full && "w-full",
-        className,
-      )}
-    >
+    <a href={href} target="_blank" rel="noopener noreferrer" className={classes}>
       <Icon className="size-[18px]" aria-hidden="true" />
-      {cta}
+      {copy.cta}
     </a>
   )
 }

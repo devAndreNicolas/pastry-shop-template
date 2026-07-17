@@ -1,49 +1,45 @@
-import { Analytics } from '@vercel/analytics/next'
-import type { Metadata, Viewport } from 'next'
-import { Playfair_Display, Inter } from 'next/font/google'
-import { ViewTransition } from 'react'
-import './globals.css'
+import { Analytics } from "@vercel/analytics/next"
+import type { Metadata, Viewport } from "next"
+import { Inter, Playfair_Display } from "next/font/google"
+import { ViewTransition } from "react"
+import "./globals.css"
 
 const playfair = Playfair_Display({
-  subsets: ['latin'],
-  variable: '--font-playfair',
-  display: 'swap',
+  subsets: ["latin"],
+  variable: "--font-playfair",
+  display: "swap",
 })
 
 const inter = Inter({
-  subsets: ['latin'],
-  variable: '--font-inter',
-  display: 'swap',
+  subsets: ["latin"],
+  variable: "--font-inter",
+  display: "swap",
 })
 
 export const metadata: Metadata = {
-  title: 'Divinas Guloseimas — Toda comemoração começa aqui',
+  title: {
+    default: "Sua Confeitaria — Template demonstrativo",
+    template: "%s — Sua Confeitaria",
+  },
   description:
-    'Bolos, fatias gourmet, kits festa, salgados e DG Burger. Peça pelo WhatsApp ou pela loja online. Divinas Guloseimas.',
-  generator: 'v0.app',
+    "Template fictício e personalizável para confeitarias, cafeterias e negócios artesanais.",
   icons: {
-    icon: [{ url: '/divinas-icon.svg', type: 'image/svg+xml' }],
-    shortcut: '/divinas-icon.svg',
+    icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
+    shortcut: "/icon.svg",
   },
 }
 
 export const viewport: Viewport = {
-  themeColor: '#DE8AA3',
-  colorScheme: 'light',
+  themeColor: "#B86445",
+  colorScheme: "light",
 }
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode
-}>) {
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="pt-BR" className={`${playfair.variable} ${inter.variable} bg-background`}>
       <body className="font-sans antialiased">
-        <ViewTransition default="route-crossfade">
-          {children}
-        </ViewTransition>
-        {process.env.NODE_ENV === 'production' && <Analytics />}
+        <ViewTransition default="route-crossfade">{children}</ViewTransition>
+        {process.env.NODE_ENV === "production" && <Analytics />}
       </body>
     </html>
   )

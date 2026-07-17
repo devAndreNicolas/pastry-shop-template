@@ -46,41 +46,41 @@
   --radius: 1rem;
 
   /* Creme */
-  --background: #fff9f7;
+  --background: #fffaf4;
   /* Chocolate */
-  --foreground: #4a2e2a;
+  --foreground: #382c27;
 
   --card: #ffffff;
-  --card-foreground: #4a2e2a;
+  --card-foreground: #382c27;
   --popover: #ffffff;
-  --popover-foreground: #4a2e2a;
+  --popover-foreground: #382c27;
 
-  /* Rosa Premium */
-  --primary: #de8aa3;
+  /* Terracota principal */
+  --primary: #b86445;
   --primary-foreground: #ffffff;
 
-  /* Rosa institucional (suave) */
-  --secondary: #f7dfe4;
-  --secondary-foreground: #4a2e2a;
+  /* Areia suave */
+  --secondary: #f1e2d4;
+  --secondary-foreground: #382c27;
 
-  --muted: #f6eae6;
-  --muted-foreground: #8a6f68;
+  --muted: #f2ebe4;
+  --muted-foreground: #76645b;
 
-  /* Dourado como acento */
-  --accent: #d6b36a;
-  --accent-foreground: #4a2e2a;
+  /* Dourado suave como acento */
+  --accent: #e7b86a;
+  --accent-foreground: #382c27;
 
   --destructive: #c0392b;
 
-  --border: #efdcd8;
-  --input: #efdcd8;
-  --ring: #de8aa3;
+  --border: #e8d7c9;
+  --input: #e8d7c9;
+  --ring: #b86445;
 
   /* Tokens de marca extras */
-  --rose-soft: #f4c5cf;
-  --caramel: #b27a52;
-  --chocolate: #4a2e2a;
-  --gold: #d6b36a;
+  --rose-soft: #ead2c2;
+  --caramel: #9b6246;
+  --chocolate: #382c27;
+  --gold: #e7b86a;
   --whatsapp: #25a55f;
 }
 
