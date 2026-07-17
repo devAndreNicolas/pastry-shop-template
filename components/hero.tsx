@@ -45,8 +45,8 @@ export function Hero() {
           <div className="absolute right-2 top-4 aspect-square w-[70%] overflow-hidden rounded-full border-8 border-card shadow-xl animate-float-slow">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/images/hero-bolo.png"
-              alt="Bolo de aniversário decorado com morangos e detalhes dourados"
+              src="https://staginganotaai.s3.us-west-2.amazonaws.com/produtos/Divinas%20Guloseimas1774897487856blob"
+              alt="Divinas Guloseimas Delivery"
               className="h-full w-full object-cover"
             />
           </div>

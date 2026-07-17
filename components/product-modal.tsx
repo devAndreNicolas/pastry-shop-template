@@ -2,7 +2,7 @@
 
 import { Dialog } from "@base-ui/react/dialog"
 import { X, Star, Users, Scale } from "lucide-react"
-import type { Product } from "@/lib/products"
+import { getProductImageSrc, type Product } from "@/lib/products"
 import type { Channel } from "@/lib/site"
 import { ChannelButton } from "@/components/channel-buttons"
 
@@ -56,8 +56,12 @@ export function ProductModal({
               <div className="relative min-h-56 bg-secondary">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
-                  src={product.image || "/placeholder.svg"}
+                  src={getProductImageSrc(product)}
                   alt={product.name}
+                  onError={(event) => {
+                    event.currentTarget.onerror = null
+                    event.currentTarget.src = "/placeholder.svg"
+                  }}
                   className="h-full w-full object-cover"
                 />
                 {product.badge ? (
@@ -146,3 +150,4 @@ export function ProductModal({
     </Dialog.Root>
   )
 }
+

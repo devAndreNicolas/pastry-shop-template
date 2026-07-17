@@ -6,7 +6,8 @@ import {
   PartyPopper,
   Coffee,
   Beef,
-  Gift,
+  CupSoda,
+  Sparkles,
 } from "lucide-react"
 import { CATEGORIES } from "@/lib/products"
 
@@ -18,7 +19,8 @@ const ICONS = {
   PartyPopper,
   Coffee,
   Beef,
-  Gift,
+  CupSoda,
+  Sparkles,
 } as const
 
 export function CategoryGrid() {

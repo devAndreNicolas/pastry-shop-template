@@ -1,7 +1,7 @@
 "use client"
 
 import { Star } from "lucide-react"
-import type { Product } from "@/lib/products"
+import { getProductImageSrc, type Product } from "@/lib/products"
 import { useStore } from "@/components/store-provider"
 
 export function ProductCard({ product }: { product: Product }) {
@@ -12,8 +12,12 @@ export function ProductCard({ product }: { product: Product }) {
       <div className="relative aspect-[4/3] overflow-hidden bg-secondary">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src={product.image || "/placeholder.svg"}
+          src={getProductImageSrc(product)}
           alt={product.name}
+          onError={(event) => {
+            event.currentTarget.onerror = null
+            event.currentTarget.src = "/placeholder.svg"
+          }}
           className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.06]"
         />
         {product.badge ? (
@@ -52,3 +56,4 @@ export function ProductCard({ product }: { product: Product }) {
     </article>
   )
 }
+
